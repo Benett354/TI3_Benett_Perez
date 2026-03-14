@@ -1,0 +1,22 @@
+C:\Users\Asuss\Desktop\Progra III\1. Con_3_datos\1. Con_3_datos\obj\Debug\1. Con_3_datos.csproj.AssemblyReference.cache
+C:\Users\Asuss\Desktop\Progra III\1. Con_3_datos\1. Con_3_datos\obj\Debug\_1.Con_3_datos.Form1.resources
+C:\Users\Asuss\Desktop\Progra III\1. Con_3_datos\1. Con_3_datos\obj\Debug\_1.Con_3_datos.Properties.Resources.resources
+C:\Users\Asuss\Desktop\Progra III\1. Con_3_datos\1. Con_3_datos\obj\Debug\1. Con_3_datos.csproj.GenerateResource.cache
+C:\Users\Asuss\Desktop\Progra III\1. Con_3_datos\1. Con_3_datos\obj\Debug\1. Con_3_datos.csproj.CoreCompileInputs.cache
+C:\Users\Asuss\Desktop\Progra III\1. Con_3_datos\1. Con_3_datos\bin\Debug\_1.Con_3_datos.exe.config
+C:\Users\Asuss\Desktop\Progra III\1. Con_3_datos\1. Con_3_datos\bin\Debug\_1.Con_3_datos.exe
+C:\Users\Asuss\Desktop\Progra III\1. Con_3_datos\1. Con_3_datos\bin\Debug\_1.Con_3_datos.pdb
+C:\Users\Asuss\Desktop\Progra III\1. Con_3_datos\1. Con_3_datos\obj\Debug\_1.Con_3_datos.exe
+C:\Users\Asuss\Desktop\Progra III\1. Con_3_datos\1. Con_3_datos\obj\Debug\_1.Con_3_datos.pdb
+C:\Users\Asuss\Desktop\Progra III\1. Con_3_datos\1. Con_3_datos\obj\Debug\_1.Con_3_datos.exe.config
+C:\Users\Asuss\Desktop\Progra III\TAREAS\3\1. Con_3_datos\1. Con_3_datos\bin\Debug\_1.Con_3_datos.exe.config
+C:\Users\Asuss\Desktop\Progra III\TAREAS\3\1. Con_3_datos\1. Con_3_datos\bin\Debug\_1.Con_3_datos.exe
+C:\Users\Asuss\Desktop\Progra III\TAREAS\3\1. Con_3_datos\1. Con_3_datos\bin\Debug\_1.Con_3_datos.pdb
+C:\Users\Asuss\Desktop\Progra III\TAREAS\3\1. Con_3_datos\1. Con_3_datos\obj\Debug\1. Con_3_datos.csproj.AssemblyReference.cache
+C:\Users\Asuss\Desktop\Progra III\TAREAS\3\1. Con_3_datos\1. Con_3_datos\obj\Debug\_1.Con_3_datos.exe.config
+C:\Users\Asuss\Desktop\Progra III\TAREAS\3\1. Con_3_datos\1. Con_3_datos\obj\Debug\_1.Con_3_datos.Form1.resources
+C:\Users\Asuss\Desktop\Progra III\TAREAS\3\1. Con_3_datos\1. Con_3_datos\obj\Debug\_1.Con_3_datos.Properties.Resources.resources
+C:\Users\Asuss\Desktop\Progra III\TAREAS\3\1. Con_3_datos\1. Con_3_datos\obj\Debug\1. Con_3_datos.csproj.GenerateResource.cache
+C:\Users\Asuss\Desktop\Progra III\TAREAS\3\1. Con_3_datos\1. Con_3_datos\obj\Debug\1. Con_3_datos.csproj.CoreCompileInputs.cache
+C:\Users\Asuss\Desktop\Progra III\TAREAS\3\1. Con_3_datos\1. Con_3_datos\obj\Debug\_1.Con_3_datos.exe
+C:\Users\Asuss\Desktop\Progra III\TAREAS\3\1. Con_3_datos\1. Con_3_datos\obj\Debug\_1.Con_3_datos.pdb

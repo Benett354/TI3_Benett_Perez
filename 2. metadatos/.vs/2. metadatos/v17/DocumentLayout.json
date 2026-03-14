@@ -1,0 +1,103 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Asuss\\Desktop\\Progra III\\TAREAS\\3\\2. metadatos\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C85E09B9-8C56-4CE2-B23B-13DAA01EDFE1}|2. metadatos\\2. metadatos.csproj|c:\\users\\asuss\\desktop\\progra iii\\tareas\\3\\2. metadatos\\2. metadatos\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C85E09B9-8C56-4CE2-B23B-13DAA01EDFE1}|2. metadatos\\2. metadatos.csproj|solutionrelative:2. metadatos\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C85E09B9-8C56-4CE2-B23B-13DAA01EDFE1}|2. metadatos\\2. metadatos.csproj|C:\\Users\\Asuss\\Desktop\\Progra III\\TAREAS\\3\\2. metadatos\\2. metadatos\\listaenlazadaimagen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C85E09B9-8C56-4CE2-B23B-13DAA01EDFE1}|2. metadatos\\2. metadatos.csproj|solutionrelative:2. metadatos\\listaenlazadaimagen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C85E09B9-8C56-4CE2-B23B-13DAA01EDFE1}|2. metadatos\\2. metadatos.csproj|C:\\Users\\Asuss\\Desktop\\Progra III\\TAREAS\\3\\2. metadatos\\2. metadatos\\nodoimagen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C85E09B9-8C56-4CE2-B23B-13DAA01EDFE1}|2. metadatos\\2. metadatos.csproj|solutionrelative:2. metadatos\\nodoimagen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C85E09B9-8C56-4CE2-B23B-13DAA01EDFE1}|2. metadatos\\2. metadatos.csproj|C:\\Users\\Asuss\\Desktop\\Progra III\\TAREAS\\3\\2. metadatos\\2. metadatos\\metadatoimagen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C85E09B9-8C56-4CE2-B23B-13DAA01EDFE1}|2. metadatos\\2. metadatos.csproj|solutionrelative:2. metadatos\\metadatoimagen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C85E09B9-8C56-4CE2-B23B-13DAA01EDFE1}|2. metadatos\\2. metadatos.csproj|C:\\Users\\Asuss\\Desktop\\Progra III\\TAREAS\\3\\2. metadatos\\2. metadatos\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C85E09B9-8C56-4CE2-B23B-13DAA01EDFE1}|2. metadatos\\2. metadatos.csproj|solutionrelative:2. metadatos\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ListaEnlazadaImagen.cs",
+              "DocumentMoniker": "C:\\Users\\Asuss\\Desktop\\Progra III\\TAREAS\\3\\2. metadatos\\2. metadatos\\ListaEnlazadaImagen.cs",
+              "RelativeDocumentMoniker": "2. metadatos\\ListaEnlazadaImagen.cs",
+              "ToolTip": "C:\\Users\\Asuss\\Desktop\\Progra III\\TAREAS\\3\\2. metadatos\\2. metadatos\\ListaEnlazadaImagen.cs",
+              "RelativeToolTip": "2. metadatos\\ListaEnlazadaImagen.cs",
+              "ViewState": "AgIAAJAAAAAAAAAAAAAqwLUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T23:24:17.2Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "NodoImagen.cs",
+              "DocumentMoniker": "C:\\Users\\Asuss\\Desktop\\Progra III\\TAREAS\\3\\2. metadatos\\2. metadatos\\NodoImagen.cs",
+              "RelativeDocumentMoniker": "2. metadatos\\NodoImagen.cs",
+              "ToolTip": "C:\\Users\\Asuss\\Desktop\\Progra III\\TAREAS\\3\\2. metadatos\\2. metadatos\\NodoImagen.cs",
+              "RelativeToolTip": "2. metadatos\\NodoImagen.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T23:22:32.86Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MetadatoImagen.cs",
+              "DocumentMoniker": "C:\\Users\\Asuss\\Desktop\\Progra III\\TAREAS\\3\\2. metadatos\\2. metadatos\\MetadatoImagen.cs",
+              "RelativeDocumentMoniker": "2. metadatos\\MetadatoImagen.cs",
+              "ToolTip": "C:\\Users\\Asuss\\Desktop\\Progra III\\TAREAS\\3\\2. metadatos\\2. metadatos\\MetadatoImagen.cs",
+              "RelativeToolTip": "2. metadatos\\MetadatoImagen.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAADwvyMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T23:22:08.869Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\Asuss\\Desktop\\Progra III\\TAREAS\\3\\2. metadatos\\2. metadatos\\Form1.cs",
+              "RelativeDocumentMoniker": "2. metadatos\\Form1.cs",
+              "ToolTip": "C:\\Users\\Asuss\\Desktop\\Progra III\\TAREAS\\3\\2. metadatos\\2. metadatos\\Form1.cs",
+              "RelativeToolTip": "2. metadatos\\Form1.cs",
+              "ViewState": "AgIAAOgAAAAAAAAAAAAkwAcBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T23:24:48.199Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Form1.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Asuss\\Desktop\\Progra III\\TAREAS\\3\\2. metadatos\\2. metadatos\\Form1.cs",
+              "RelativeDocumentMoniker": "2. metadatos\\Form1.cs",
+              "ToolTip": "C:\\Users\\Asuss\\Desktop\\Progra III\\TAREAS\\3\\2. metadatos\\2. metadatos\\Form1.cs [Dise\u00F1o]",
+              "RelativeToolTip": "2. metadatos\\Form1.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T23:21:54.899Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

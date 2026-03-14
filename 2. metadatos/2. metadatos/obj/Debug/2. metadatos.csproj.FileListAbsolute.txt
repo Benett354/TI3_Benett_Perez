@@ -1,0 +1,22 @@
+C:\Users\Asuss\Desktop\Progra III\2. metadatos\2. metadatos\bin\Debug\_2.metadatos.exe.config
+C:\Users\Asuss\Desktop\Progra III\2. metadatos\2. metadatos\bin\Debug\_2.metadatos.exe
+C:\Users\Asuss\Desktop\Progra III\2. metadatos\2. metadatos\bin\Debug\_2.metadatos.pdb
+C:\Users\Asuss\Desktop\Progra III\2. metadatos\2. metadatos\obj\Debug\2. metadatos.csproj.AssemblyReference.cache
+C:\Users\Asuss\Desktop\Progra III\2. metadatos\2. metadatos\obj\Debug\_2.metadatos.Form1.resources
+C:\Users\Asuss\Desktop\Progra III\2. metadatos\2. metadatos\obj\Debug\_2.metadatos.Properties.Resources.resources
+C:\Users\Asuss\Desktop\Progra III\2. metadatos\2. metadatos\obj\Debug\2. metadatos.csproj.GenerateResource.cache
+C:\Users\Asuss\Desktop\Progra III\2. metadatos\2. metadatos\obj\Debug\2. metadatos.csproj.CoreCompileInputs.cache
+C:\Users\Asuss\Desktop\Progra III\2. metadatos\2. metadatos\obj\Debug\_2.metadatos.exe
+C:\Users\Asuss\Desktop\Progra III\2. metadatos\2. metadatos\obj\Debug\_2.metadatos.pdb
+C:\Users\Asuss\Desktop\Progra III\2. metadatos\2. metadatos\obj\Debug\_2.metadatos.exe.config
+C:\Users\Asuss\Desktop\Progra III\TAREAS\3\2. metadatos\2. metadatos\bin\Debug\_2.metadatos.exe.config
+C:\Users\Asuss\Desktop\Progra III\TAREAS\3\2. metadatos\2. metadatos\bin\Debug\_2.metadatos.exe
+C:\Users\Asuss\Desktop\Progra III\TAREAS\3\2. metadatos\2. metadatos\bin\Debug\_2.metadatos.pdb
+C:\Users\Asuss\Desktop\Progra III\TAREAS\3\2. metadatos\2. metadatos\obj\Debug\2. metadatos.csproj.AssemblyReference.cache
+C:\Users\Asuss\Desktop\Progra III\TAREAS\3\2. metadatos\2. metadatos\obj\Debug\_2.metadatos.exe.config
+C:\Users\Asuss\Desktop\Progra III\TAREAS\3\2. metadatos\2. metadatos\obj\Debug\_2.metadatos.Form1.resources
+C:\Users\Asuss\Desktop\Progra III\TAREAS\3\2. metadatos\2. metadatos\obj\Debug\_2.metadatos.Properties.Resources.resources
+C:\Users\Asuss\Desktop\Progra III\TAREAS\3\2. metadatos\2. metadatos\obj\Debug\2. metadatos.csproj.GenerateResource.cache
+C:\Users\Asuss\Desktop\Progra III\TAREAS\3\2. metadatos\2. metadatos\obj\Debug\2. metadatos.csproj.CoreCompileInputs.cache
+C:\Users\Asuss\Desktop\Progra III\TAREAS\3\2. metadatos\2. metadatos\obj\Debug\_2.metadatos.exe
+C:\Users\Asuss\Desktop\Progra III\TAREAS\3\2. metadatos\2. metadatos\obj\Debug\_2.metadatos.pdb
